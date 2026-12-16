@@ -1,0 +1,9 @@
+campaign,campaign_type,impressions,clicks,spend,orders,sales,ctr,cvr,acos,roas,status,spend_rank
+Office Chairs - Broad,Sponsored Products,792912,5496,88492.37,124,231618.45,0.0069,0.0226,0.3821,2.62,Above target,1
+Office Chairs - Exact,Sponsored Products,457983,5086,71592.78,295,558633.79,0.0111,0.058,0.1282,7.8,On target,2
+Desk Lamps - Brand,Sponsored Brands,527667,4830,52890.29,194,153884.05,0.0092,0.0402,0.3437,2.91,Above target,3
+Printer Paper - Exact,Sponsored Products,615679,8103,48907.27,872,365297.11,0.0132,0.1076,0.1339,7.47,On target,4
+Whiteboards - Brand,Sponsored Brands,344244,3469,41563.83,185,230047.64,0.0101,0.0533,0.1807,5.53,On target,5
+Printer Paper - Auto,Sponsored Products,722285,5803,40532.72,304,121173.36,0.008,0.0524,0.3345,2.99,Above target,6
+Safety Gloves - Exact,Sponsored Products,378180,4588,36705.09,378,211398.86,0.0121,0.0824,0.1736,5.76,On target,7
+Storage Bins - Retarget,Sponsored Display,967981,3906,35289.58,108,70609.02,0.004,0.0276,0.4998,2.0,Above target,8
